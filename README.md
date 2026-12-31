@@ -1,18 +1,13 @@
-# Hi, I'm Mujahid 
+# Mujahid Shaikh
 
-SDE Intern building production software
+ML systems researcher and software engineer building **[Stillfield](https://github.com/rookiedev07/Stillfield)** — a physics-native sequence modeling architecture (**Rylus-1**) designed for constant-memory long-context reasoning.
 
-- Currently interning as an **SDE Intern**, working on a **.NET → .NET Core migration** and rebuilding a company website frontend from scratch
-- Co-built and shipped **TRCAC EduVeda**, a full LMS (React/Vite + Node/Express/MongoDB) for a real college — approved by the institution's trustee, currently rolling out to real staff and students
-- Built a full client-facing website for **Your Source Global**, a BPO/outsourcing company
-- Currently leveling up through **Linux → RHCSA → cybersecurity**, going deep on infrastructure and security instead of grinding standard DSA
-- Also tinker with game dev and AI side projects when I get the time
+### Current Focus
+- **[Stillfield / Rylus-1](https://github.com/rookiedev07/Stillfield):** 80/20 Selective Hybrid-DCO architecture with custom FP32-state Triton symplectic scan kernels. Outperformed a FLOP-matched dense Transformer baseline across all three checkpoints (`-0.2037` to `-0.0249` nats) while reducing 128K-context state memory by `1,245.9x` (`9.25 MB` vs. `11.52 GB` at 371M scale).
+- **Systems & Production Engineering:** Shipped **TRCAC EduVeda** (full-stack college LMS deployed to live staff and students), production `.NET` to `.NET Core` migrations, and client web platforms.
 
-### Tech I work with
-`JavaScript` `TypeScript` `React` `Node.js / Express` `MongoDB` `.NET / .NET Core` `Linux`
+### Stack
+`Python` `PyTorch` `Triton` `CUDA` `Linux` `TypeScript` `Node.js` `.NET Core`
 
-### What I'm about
-I like building things that real people actually depend on — not just things that pass a grading rubric. If a project I ship breaks, it's someone else's workday, not just my grade.
-
-### Let's connect
-Feel free to check out my pinned repos below, or reach out if you want to talk about Linux, backend systems, or building software for people who aren't your professor.
+### Selected Work
+- **[Stillfield](https://github.com/rookiedev07/Stillfield)** — Selective input-gated Hybrid-DCO architecture, Triton symplectic kernels, and FLOP-matched scaling benchmarks.
